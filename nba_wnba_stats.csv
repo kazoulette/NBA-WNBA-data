@@ -1,0 +1,44 @@
+nom;ligue;equipe;saison;points_moy;rebonds_moy;passes_moy;minutes_moy;revenu_annuel_millions;followers_millions;revenu_par_point;popularite_relative
+LeBron James;NBA;Liberty;2022;31,5;2,3;4,8;26,9;37,94;16,49;1,204;55,1
+Stephen Curry;NBA;Bucks;2022;27;10,4;4,6;37,5;43,21;15,06;1,6;50,3
+Kevin Durant;NBA;Aces;2023;21,3;6,5;3,6;35,3;53,43;21,08;2,508;70,4
+Giannis Antetokounmpo;NBA;Mavs;2023;10,3;6;1,1;33;39,34;8,81;3,819;29,4
+Luka Doncic;NBA;Liberty;2022;33,6;11,3;2,8;24,2;21,26;8,08;0,633;27
+Nikola Jokic;NBA;Mercury;2022;24,1;9,3;7,4;24,6;10,8;5,88;0,448;19,6
+Jayson Tatum;NBA;Celtics;2022;19,6;5,3;8,1;20,7;30,11;7,34;1,536;24,5
+Joel Embiid;NBA;Liberty;2024;10,4;7,7;6,5;32,8;17,01;17,18;1,636;57,4
+Ja Morant;NBA;Aces;2024;15,8;7,2;9,3;22;27,91;12,71;1,766;42,5
+Damian Lillard;NBA;Mavs;2024;16;11,6;6,9;27,9;53,58;2,88;3,349;9,6
+James Harden;NBA;Bucks;2023;27,1;10,4;9,2;23,6;22,84;8,36;0,843;27,9
+Jimmy Butler;NBA;Aces;2024;25,2;9,5;8,7;36,1;11,71;8,16;0,465;27,3
+Devin Booker;NBA;Aces;2023;30,8;7,4;5;28,6;24,6;21,19;0,799;70,8
+Kawhi Leonard;NBA;Celtics;2023;14,3;7,9;1,9;30,1;54,88;21,66;3,838;72,4
+Anthony Davis;NBA;Nuggets;2024;19,8;11,7;4,3;32,5;19,97;5,29;1,009;17,7
+Trae Young;NBA;Mavs;2023;14,6;8,1;7;22,5;40,62;29,93;2,782;100
+Paul George;NBA;Warriors;2024;28,9;4,8;7;30,9;5,03;8,74;0,174;29,2
+Kyrie Irving;NBA;Aces;2024;20,6;5;6,3;29,7;24,39;29,32;1,184;98
+Zion Williamson;NBA;Nuggets;2022;15,2;3,7;3,5;23,7;21,76;12,92;1,432;43,2
+Donovan Mitchell;NBA;Warriors;2024;24,2;2,2;6,1;37;14,06;1,96;0,581;6,5
+A'ja Wilson;WNBA;Lakers;2022;9,2;11,4;5,9;25;0,14;0,17;0,015;0,6
+Breanna Stewart;WNBA;Lakers;2024;15,8;9,9;5,6;35,9;0,11;1,49;0,007;5
+Brittney Griner;WNBA;Celtics;2023;18,9;8,7;6,7;33,5;0,12;1,15;0,006;3,8
+Candace Parker;WNBA;Warriors;2022;9,6;7,8;3,3;37,2;0,13;1,71;0,014;5,7
+Sabrina Ionescu;WNBA;Mavs;2024;8,5;5,7;6,3;26;0,26;0,89;0,031;3
+Elena Delle Donne;WNBA;Mercury;2024;24,6;11,4;9,8;29,9;0,08;0,47;0,003;1,6
+Kelsey Plum;WNBA;Nuggets;2024;15,3;11,7;5,4;30,3;0,23;2,46;0,015;8,2
+Nneka Ogwumike;WNBA;Liberty;2023;10,2;4,8;9,2;37,6;0,19;2,11;0,019;7
+Jewell Loyd;WNBA;Bucks;2024;24,9;5,1;4,9;21,4;0,12;2,16;0,005;7,2
+Arike Ogunbowale;WNBA;Liberty;2024;24,3;6,9;4,2;25,5;0,15;0,7;0,006;2,3
+Skylar Diggins-Smith;WNBA;Aces;2024;16,2;6,5;6,8;23,4;0,11;0,19;0,007;0,6
+Courtney Vandersloot;WNBA;Lakers;2024;22,7;11,9;7;24,8;0,2;0,83;0,009;2,8
+Kahleah Copper;WNBA;Nuggets;2022;8,8;3,8;8,8;28,7;0,07;1,39;0,008;4,6
+Jonquel Jones;WNBA;Aces;2022;10,6;2,2;3,1;26,7;0,05;0,88;0,005;2,9
+Sylvia Fowles;WNBA;Mavs;2024;19;6,9;5,5;27,1;0,21;2,09;0,011;7
+Rhyne Howard;WNBA;Bucks;2023;21,9;3,8;6,1;35,2;0,1;0,75;0,005;2,5
+Napheesa Collier;WNBA;Warriors;2022;22,1;5,7;7,9;36,7;0,07;2,42;0,003;8,1
+Allisha Gray;WNBA;Nuggets;2024;13,1;9,4;1,4;21,3;0,15;1,2;0,011;4
+Jackie Young;WNBA;Nuggets;2022;22,8;9,2;10;23,8;0,06;2,12;0,003;7,1
+Marine Johannes;WNBA;Lakers;2022;22;5,1;5,2;32,1;0,27;0,57;0,012;1,9
+;;;;;;;;;;;
+;;;;;;;;;;;
+;;;;;;;;;;;
